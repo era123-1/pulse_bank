@@ -29,6 +29,6 @@ This project is **frontend only** and designed for demonstration, learning, and 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/era123-1/PulseBank.git
+git clone https://github.com/era123-1/pulse_bank.git
 cd PulseBank
 ```
